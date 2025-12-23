@@ -1,0 +1,31 @@
+# Job Application Autofill – Chrome Extension
+
+## Overview
+Job Application Autofill is a simple and lightweight Chrome Extension that helps users automatically fill common job application form fields with a single click.  
+It is built using pure JavaScript and Chrome Extension APIs (Manifest V3) without any external frameworks.
+
+This extension is designed to save time and reduce repetitive typing while applying for jobs.
+
+---
+
+## Features
+- One-click form autofill
+- Automatically detects common fields:
+  - Full Name
+  - Email Address
+  - Phone Number
+  - Skills / Experience
+- Clean and premium popup UI
+- Works on most standard HTML job application forms
+- No external libraries or frameworks used
+
+---
+
+## Tech Stack
+- JavaScript (ES6+)
+- Chrome Extensions
+- HTML & CSS
+
+---
+
+## Project Structure
